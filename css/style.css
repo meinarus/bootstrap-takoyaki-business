@@ -54,7 +54,7 @@ h2 {
 }
 
 .heading_container h2 span {
-  color: #ffbe33;
+  color: #c0392b;
 }
 
 .heading_container p {
@@ -173,7 +173,7 @@ a:focus {
 
 .custom_nav-container .navbar-nav .nav-item:hover .nav-link,
 .custom_nav-container .navbar-nav .nav-item.active .nav-link {
-  color: #ffbe33;
+  color: #c0392b;
 }
 
 .custom_nav-container .nav_search-btn {
@@ -186,7 +186,7 @@ a:focus {
 }
 
 .custom_nav-container .nav_search-btn:hover {
-  color: #ffbe33;
+  color: #c0392b;
 }
 
 .user_option {
@@ -202,7 +202,7 @@ a:focus {
   color: #ffffff;
 }
 .user_option .user_link:hover {
-  color: #ffbe33;
+  color: #c0392b;
 }
 
 .user_option .cart_link {
@@ -219,13 +219,13 @@ a:focus {
 }
 
 .user_option .cart_link:hover svg {
-  fill: #ffbe33;
+  fill: #c0392b;
 }
 
 .user_option .order_online {
   display: inline-block;
   padding: 8px 30px;
-  background-color: #ffbe33;
+  background-color: #c0392b;
   color: #ffffff;
   border-radius: 45px;
   transition: all 0.3s;
@@ -233,7 +233,7 @@ a:focus {
 }
 
 .user_option .order_online:hover {
-  background-color: #e69c00;
+  background-color: #a93226;
 }
 
 .custom_nav-container .navbar-toggler {
@@ -326,7 +326,7 @@ a:focus {
 .slider_section .detail-box a {
   display: inline-block;
   padding: 10px 45px;
-  background-color: #ffbe33;
+  background-color: #c0392b;
   color: #ffffff;
   border-radius: 45px;
   transition: all 0.3s;
@@ -335,7 +335,7 @@ a:focus {
 }
 
 .slider_section .detail-box a:hover {
-  background-color: #e69c00;
+  background-color: #a93226;
 }
 
 .slider_section .img-box img {
@@ -361,7 +361,7 @@ a:focus {
 .slider_section .carousel-indicators .active {
   width: 20px;
   height: 20px;
-  background-color: #ffbe33;
+  background-color: #c0392b;
 }
 
 /* offer section */
@@ -376,7 +376,7 @@ a:focus {
   margin-top: 45px;
   border-radius: 5px;
   padding: 20px 15px;
-  background-color: #222831;
+  background-color: #2c1810;
   color: #ffffff;
 }
 
@@ -388,7 +388,7 @@ a:focus {
   position: relative;
   transition: all 0.5s;
   border-radius: 100%;
-  border: 5px solid #ffbe33;
+  border: 5px solid #c0392b;
   overflow: hidden;
 }
 
@@ -416,7 +416,7 @@ a:focus {
 .offer_section .box .detail-box a {
   display: inline-block;
   padding: 10px 30px;
-  background-color: #ffbe33;
+  background-color: #c0392b;
   color: #ffffff;
   border-radius: 45px;
   transition: all 0.3s;
@@ -424,7 +424,7 @@ a:focus {
 }
 
 .offer_section .box .detail-box a:hover {
-  background-color: #e69c00;
+  background-color: #a93226;
 }
 
 .offer_section .box .detail-box a svg {
@@ -455,7 +455,7 @@ a:focus {
 }
 
 .food_section .filters_menu li.active {
-  background-color: #222831;
+  background-color: #2c1810;
   color: #ffffff;
 }
 
@@ -465,11 +465,11 @@ a:focus {
   border-radius: 15px;
   overflow: hidden;
   color: #ffffff;
-  background: linear-gradient(to bottom, #f1f2f3 25px, #222831 25px);
+  background: linear-gradient(to bottom, #f5f0e8 25px, #2c1810 25px);
 }
 
 .food_section .box .img-box {
-  background: #f1f2f3;
+  background: #f5f0e8;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -510,7 +510,7 @@ a:focus {
   width: 40px;
   height: 40px;
   border-radius: 100%;
-  background: #ffbe33;
+  background: #c0392b;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -535,7 +535,7 @@ a:focus {
 .food_section .btn-box a {
   display: inline-block;
   padding: 10px 55px;
-  background-color: #ffbe33;
+  background-color: #c0392b;
   color: #ffffff;
   border-radius: 45px;
   transition: all 0.3s;
@@ -543,12 +543,12 @@ a:focus {
 }
 
 .food_section .btn-box a:hover {
-  background-color: #e69c00;
+  background-color: #a93226;
 }
 
 /* about section */
 .about_section {
-  background: #222831;
+  background: #2c1810;
   color: #ffffff;
 }
 
@@ -576,7 +576,7 @@ a:focus {
 .about_section .detail-box a {
   display: inline-block;
   padding: 10px 45px;
-  background-color: #ffbe33;
+  background-color: #c0392b;
   color: #ffffff;
   border-radius: 45px;
   transition: all 0.3s;
@@ -585,7 +585,7 @@ a:focus {
 }
 
 .about_section .detail-box a:hover {
-  background-color: #e69c00;
+  background-color: #a93226;
 }
 
 /* book section */
@@ -625,14 +625,14 @@ a:focus {
   text-transform: uppercase;
   display: inline-block;
   padding: 10px 55px;
-  background-color: #ffbe33;
+  background-color: #c0392b;
   color: #ffffff;
   border-radius: 45px;
   transition: all 0.3s;
 }
 
 .book_section .form_container button:hover {
-  background-color: #e69c00;
+  background-color: #a93226;
 }
 
 .book_section .map_container {
@@ -675,7 +675,7 @@ a:focus {
   height: 100%;
   object-fit: cover;
   border-radius: 100%;
-  border: 5px solid #ffbe33;
+  border: 5px solid #c0392b;
   position: relative;
 }
 
@@ -686,12 +686,12 @@ a:focus {
   top: 0;
   width: 20px;
   height: 20px;
-  background-color: #ffbe33;
+  background-color: #c0392b;
   transform: rotate(45deg) translateX(-50%);
 }
 
 .client_section .box .detail-box {
-  background-color: #222831;
+  background-color: #2c1810;
   color: #ffffff;
   padding: 25px 25px 15px 25px;
   border-radius: 5px;
@@ -714,7 +714,7 @@ a:focus {
   position: relative;
   width: 45px;
   height: 45px;
-  background-color: #ffbe33;
+  background-color: #c0392b;
   color: #ffffff;
   outline: none;
   font-size: 24px;
@@ -734,7 +734,7 @@ a:focus {
 
 .client_section .carousel-control-prev:hover,
 .client_section .carousel-control-next:hover {
-  background-color: #e69c00;
+  background-color: #a93226;
 }
 
 .client_section .testimonial-slide {
@@ -782,19 +782,19 @@ a:focus {
   text-transform: uppercase;
   display: inline-block;
   padding: 10px 55px;
-  background-color: #ffbe33;
+  background-color: #c0392b;
   color: #ffffff;
   border-radius: 0px;
   transition: all 0.3s;
 }
 
 .contact_section .form_container button:hover {
-  background-color: #e69c00;
+  background-color: #a93226;
 }
 
 /* footer section*/
 .footer_section {
-  background-color: #222831;
+  background-color: #2c1810;
   color: #ffffff;
   padding: 75px 0 40px 0;
   text-align: center;
@@ -834,7 +834,7 @@ a:focus {
 }
 
 .footer_section .footer_contact .contact_link_box a:hover {
-  color: #ffbe33;
+  color: #c0392b;
 }
 
 .footer_section .footer-logo {
@@ -856,7 +856,7 @@ a:focus {
   display: flex;
   justify-content: center;
   align-items: center;
-  color: #222831;
+  color: #2c1810;
   width: 30px;
   height: 30px;
   border-radius: 100%;
@@ -866,7 +866,7 @@ a:focus {
 }
 
 .footer_section .footer_social a:hover {
-  color: #ffbe33;
+  color: #c0392b;
 }
 
 .footer_section .footer-info {
