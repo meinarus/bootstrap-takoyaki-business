@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <link rel="shortcut icon" href="images/favicon.png" />
+    <link rel="shortcut icon" href="images/logo.png" />
     <title>Tako My Money</title>
 
     <!-- bootstrap core css -->
@@ -25,13 +25,18 @@
   <body class="sub_page">
     <div class="hero_area">
       <div class="bg-box">
-        <img src="images/hero-bg.jpg" alt="" />
+        <img src="images/hero-bg.png" alt="" />
       </div>
       <!-- header section -->
       <header class="header_section">
         <div class="container">
           <nav class="navbar navbar-expand-lg custom_nav-container">
-            <a class="navbar-brand" href="index.html">
+            <a class="navbar-brand d-flex align-items-center" href="index.html">
+              <img
+                src="images/logo.png"
+                alt="Tako My Money"
+                style="height: 40px; margin-right: 8px"
+              />
               <span>Tako My Money</span>
             </a>
 
@@ -117,28 +122,27 @@
 
         <ul class="filters_menu">
           <li class="active" data-filter="*">All</li>
-          <li data-filter=".burger">Burger</li>
-          <li data-filter=".pizza">Pizza</li>
-          <li data-filter=".pasta">Pasta</li>
-          <li data-filter=".fries">Fries</li>
+          <li data-filter=".regular">Regular</li>
+          <li data-filter=".special">Special</li>
+          <li data-filter=".deluxe">Deluxe</li>
         </ul>
 
         <div class="filters-content">
           <div class="row grid">
-            <div class="col-sm-6 col-lg-4 all food-item pizza">
+            <div class="col-sm-6 col-lg-4 all food-item regular">
               <div class="box">
                 <div>
                   <div class="img-box">
-                    <img src="images/f1.png" alt="" />
+                    <img src="images/regular-classic.png" alt="" />
                   </div>
                   <div class="detail-box">
-                    <h5>Delicious Pizza</h5>
+                    <h5>Classic Takoyaki</h5>
                     <p>
-                      Veniam debitis quaerat officiis quasi cupiditate quo,
-                      quisquam velit, magnam voluptatem repellendus sed eaque
+                      Traditional octopus-filled takoyaki topped with takoyaki
+                      sauce, mayo, bonito flakes, and nori
                     </p>
                     <div class="options">
-                      <h6>$20</h6>
+                      <h6>$5</h6>
                       <a href="">
                         <svg
                           xmlns="http://www.w3.org/2000/svg"
@@ -172,20 +176,20 @@
                 </div>
               </div>
             </div>
-            <div class="col-sm-6 col-lg-4 all food-item burger">
+            <div class="col-sm-6 col-lg-4 all food-item regular">
               <div class="box">
                 <div>
                   <div class="img-box">
-                    <img src="images/f2.png" alt="" />
+                    <img src="images/regular-cheese.png" alt="" />
                   </div>
                   <div class="detail-box">
-                    <h5>Delicious Burger</h5>
+                    <h5>Cheese Takoyaki</h5>
                     <p>
-                      Veniam debitis quaerat officiis quasi cupiditate quo,
-                      quisquam velit, magnam voluptatem repellendus sed eaque
+                      Golden takoyaki balls loaded with melted cheese and
+                      drizzled with garlic mayo sauce
                     </p>
                     <div class="options">
-                      <h6>$15</h6>
+                      <h6>$6</h6>
                       <a href="">
                         <svg
                           xmlns="http://www.w3.org/2000/svg"
@@ -219,20 +223,20 @@
                 </div>
               </div>
             </div>
-            <div class="col-sm-6 col-lg-4 all food-item pizza">
+            <div class="col-sm-6 col-lg-4 all food-item regular">
               <div class="box">
                 <div>
                   <div class="img-box">
-                    <img src="images/f3.png" alt="" />
+                    <img src="images/regular-spicy.png" alt="" />
                   </div>
                   <div class="detail-box">
-                    <h5>Delicious Pizza</h5>
+                    <h5>Spicy Takoyaki</h5>
                     <p>
-                      Veniam debitis quaerat officiis quasi cupiditate quo,
-                      quisquam velit, magnam voluptatem repellendus sed eaque
+                      Classic takoyaki kicked up with spicy sriracha sauce,
+                      chili flakes, and a squeeze of lime
                     </p>
                     <div class="options">
-                      <h6>$17</h6>
+                      <h6>$6</h6>
                       <a href="">
                         <svg
                           xmlns="http://www.w3.org/2000/svg"
@@ -266,20 +270,20 @@
                 </div>
               </div>
             </div>
-            <div class="col-sm-6 col-lg-4 all food-item pasta">
+            <div class="col-sm-6 col-lg-4 all food-item special">
               <div class="box">
                 <div>
                   <div class="img-box">
-                    <img src="images/f4.png" alt="" />
+                    <img src="images/special-bacon-and-cheese.png" alt="" />
                   </div>
                   <div class="detail-box">
-                    <h5>Delicious Pasta</h5>
+                    <h5>Bacon & Cheese Takoyaki</h5>
                     <p>
-                      Veniam debitis quaerat officiis quasi cupiditate quo,
-                      quisquam velit, magnam voluptatem repellendus sed eaque
+                      Crispy bacon bits and melted cheese on top of our
+                      signature takoyaki, finished with teriyaki glaze
                     </p>
                     <div class="options">
-                      <h6>$18</h6>
+                      <h6>$8</h6>
                       <a href="">
                         <svg
                           xmlns="http://www.w3.org/2000/svg"
@@ -313,20 +317,20 @@
                 </div>
               </div>
             </div>
-            <div class="col-sm-6 col-lg-4 all food-item fries">
+            <div class="col-sm-6 col-lg-4 all food-item special">
               <div class="box">
                 <div>
                   <div class="img-box">
-                    <img src="images/f5.png" alt="" />
+                    <img src="images/special-mentai.png" alt="" />
                   </div>
                   <div class="detail-box">
-                    <h5>French Fries</h5>
+                    <h5>Mentai Takoyaki</h5>
                     <p>
-                      Veniam debitis quaerat officiis quasi cupiditate quo,
-                      quisquam velit, magnam voluptatem repellendus sed eaque
+                      Creamy mentaiko sauce generously drizzled over freshly
+                      made takoyaki with tempura flakes
                     </p>
                     <div class="options">
-                      <h6>$10</h6>
+                      <h6>$9</h6>
                       <a href="">
                         <svg
                           xmlns="http://www.w3.org/2000/svg"
@@ -360,20 +364,20 @@
                 </div>
               </div>
             </div>
-            <div class="col-sm-6 col-lg-4 all food-item pizza">
+            <div class="col-sm-6 col-lg-4 all food-item special">
               <div class="box">
                 <div>
                   <div class="img-box">
-                    <img src="images/f6.png" alt="" />
+                    <img src="images/special-okonomiyaki-style.png" alt="" />
                   </div>
                   <div class="detail-box">
-                    <h5>Delicious Pizza</h5>
+                    <h5>Okonomiyaki-Style Takoyaki</h5>
                     <p>
-                      Veniam debitis quaerat officiis quasi cupiditate quo,
-                      quisquam velit, magnam voluptatem repellendus sed eaque
+                      Takoyaki served okonomiyaki-style with shredded cabbage,
+                      special sauce, mayo, and bonito flakes
                     </p>
                     <div class="options">
-                      <h6>$15</h6>
+                      <h6>$8</h6>
                       <a href="">
                         <svg
                           xmlns="http://www.w3.org/2000/svg"
@@ -407,17 +411,17 @@
                 </div>
               </div>
             </div>
-            <div class="col-sm-6 col-lg-4 all food-item burger">
+            <div class="col-sm-6 col-lg-4 all food-item deluxe">
               <div class="box">
                 <div>
                   <div class="img-box">
-                    <img src="images/f7.png" alt="" />
+                    <img src="images/deluxe-truffle.png" alt="" />
                   </div>
                   <div class="detail-box">
-                    <h5>Tasty Burger</h5>
+                    <h5>Truffle Takoyaki</h5>
                     <p>
-                      Veniam debitis quaerat officiis quasi cupiditate quo,
-                      quisquam velit, magnam voluptatem repellendus sed eaque
+                      Premium takoyaki with truffle oil, parmesan cheese, and a
+                      sprinkle of furikake seasoning
                     </p>
                     <div class="options">
                       <h6>$12</h6>
@@ -454,20 +458,20 @@
                 </div>
               </div>
             </div>
-            <div class="col-sm-6 col-lg-4 all food-item burger">
+            <div class="col-sm-6 col-lg-4 all food-item deluxe">
               <div class="box">
                 <div>
                   <div class="img-box">
-                    <img src="images/f8.png" alt="" />
+                    <img src="images/deluxe-samurai-set.png" alt="" />
                   </div>
                   <div class="detail-box">
-                    <h5>Tasty Burger</h5>
+                    <h5>Samurai Takoyaki Set</h5>
                     <p>
-                      Veniam debitis quaerat officiis quasi cupiditate quo,
-                      quisquam velit, magnam voluptatem repellendus sed eaque
+                      A feast of 12 pieces with three different flavors —
+                      classic, cheese, and spicy — perfect for sharing
                     </p>
                     <div class="options">
-                      <h6>$14</h6>
+                      <h6>$15</h6>
                       <a href="">
                         <svg
                           xmlns="http://www.w3.org/2000/svg"
@@ -501,20 +505,20 @@
                 </div>
               </div>
             </div>
-            <div class="col-sm-6 col-lg-4 all food-item pasta">
+            <div class="col-sm-6 col-lg-4 all food-item deluxe">
               <div class="box">
                 <div>
                   <div class="img-box">
-                    <img src="images/f9.png" alt="" />
+                    <img src="images/deluxe-supreme-platter.png" alt="" />
                   </div>
                   <div class="detail-box">
-                    <h5>Delicious Pasta</h5>
+                    <h5>Tako Supreme Platter</h5>
                     <p>
-                      Veniam debitis quaerat officiis quasi cupiditate quo,
-                      quisquam velit, magnam voluptatem repellendus sed eaque
+                      Our ultimate platter with 15 assorted takoyaki, side of
+                      edamame, miso soup, and iced tea
                     </p>
                     <div class="options">
-                      <h6>$10</h6>
+                      <h6>$20</h6>
                       <a href="">
                         <svg
                           xmlns="http://www.w3.org/2000/svg"
